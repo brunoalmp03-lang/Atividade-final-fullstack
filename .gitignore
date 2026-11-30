@@ -1,0 +1,22 @@
+﻿# Dependencies / env
+.env
+/vendor/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime
+/storage/logs/*
+!/storage/logs/.gitkeep
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+
+# Sensitive
+*.local.php
+
+storage/smoke*.php
+storage/test_*.php
